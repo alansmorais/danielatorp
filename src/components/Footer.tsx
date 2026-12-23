@@ -160,6 +160,17 @@ export const Footer: React.FC<FooterProps> = ({
           <p className="text-xs text-neutral-400">
             © 2026 Alle rettigheter forbeholdt | Daniela Torp
           </p>
+          <p className="text-xs text-neutral-500">
+            Online booking ·{' '}
+            <a
+              href="https://bookei.app.br/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#ee5a7a] font-medium underline hover:opacity-80 transition-opacity"
+            >
+              Prøv gratis på Bookei
+            </a>
+          </p>
         </div>
       </div>
     </footer>
